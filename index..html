@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Éric ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     INÍCIO
+===================================================== -->
+
+<section id="inicio" class="container tela">
+
+    <h1>❤️ Para Éric Araújo ❤️</h1>
+
+    <p>Oi, meu amor! 💕</p>
+
+    <p>
+        Eu preparei esse joguinho especialmente para você.
+    </p>
+
+    <p>
+        Será que você realmente me conhece?
+    </p>
+
+    <button type="button" onclick="comecar()">
+        COMEÇAR ❤️
+    </button>
+
+</section>
+
+
+<!-- =====================================================
+     PERGUNTA 1
+===================================================== -->
+
+<section id="fase1" class="container tela escondido">
+
+    <h2>❤️ Pergunta 1 ❤️</h2>
+
+    <p>Qual é a minha cor favorita?</p>
+
+    <button onclick="acertou1()">🖤 Preto</button>
+    <button onclick="errou()">💙 Azul</button>
+    <button onclick="errou()">💚 Verde</button>
+
+</section>
+
+
+<!-- =====================================================
+     PERGUNTA 2
+===================================================== -->
+
+<section id="fase2" class="container tela escondido">
+
+    <h2>❤️ Pergunta 2 ❤️</h2>
+
+    <p>Qual é a minha comida favorita?</p>
+
+    <button onclick="acertou2()">🌽 Cuscuz</button>
+    <button onclick="errou()">🍕 Pizza</button>
+    <button onclick="errou()">🍔 Hambúrguer</button>
+
+</section>
+
+
+<!-- =====================================================
+     PERGUNTA 3
+===================================================== -->
+
+<section id="fase3" class="container tela escondido">
+
+    <h2>❤️ Pergunta 3 ❤️</h2>
+
+    <p>O que a Emely mais gosta de fazer?</p>
+
+    <button onclick="acertou3()">😴 Dormir</button>
+    <button onclick="errou()">🎮 Jogar</button>
+    <button onclick="errou()">🍳 Cozinhar</button>
+
+</section>
+
+
+<!-- =====================================================
+     QUEBRA-CABEÇA
+===================================================== -->
+
+<section id="quebra" class="container tela escondido">
+
+    <h2>🧩 Quebra-cabeça ❤️</h2>
+
+    <p>Monte o coração na ordem certa!</p>
+
+    <div id="puzzle">
+
+        <button onclick="peca(1)">❤️</button>
+        <button onclick="peca(2)">💗</button>
+        <button onclick="peca(3)">💖</button>
+        <button onclick="peca(4)">💕</button>
+
+    </div>
+
+    <p id="resultadoPuzzle"></p>
+
+    <button
+        id="continuarJogo"
+        onclick="irParaJogo()"
+        class="escondido">
+        CONTINUAR 🎮
+    </button>
+
+</section>
+
+
+<!-- =====================================================
+     FASE DO GATINHO
+===================================================== -->
+
+<section id="jogo" class="container tela escondido">
+
+    <h2>🐱 A Jornada do Gatinho 🎀</h2>
+
+    <p>
+        Ajude o gatinho branco a encontrar seu amor! ❤️
+    </p>
+
+    <div id="game">
+
+        <img
+            id="gatoBranco"
+            src="gatinho.png"
+            alt="Gatinho"
+        >
+
+        <div id="plataformas"></div>
+
+        <div class="coracao">❤️</div>
+        <div class="coracao">💕</div>
+        <div class="coracao">💗</div>
+
+        <div id="avisoPulo">
+            ⬆️ Pule!
+        </div>
+
+        <div id="avisoQueda">
+            💔 Você caiu!
+        </div>
+
+    </div>
+
+    <div class="controles">
+
+        <button onclick="andarEsquerda()">⬅️</button>
+
+        <button onclick="pularGato()">⬆️</button>
+
+        <button onclick="andarDireita()">➡️</button>
+
+    </div>
+
+    <p id="mensagemJogo"></p>
+
+    <p class="dicaTeclado">
+        ⬅️ ➡️ para andar • ⬆️ para pular
+    </p>
+
+</section>
+
+
+<!-- =====================================================
+     LABIRINTO
+===================================================== -->
+
+<section id="labirintoFase" class="container tela escondido">
+
+    <h2>🌲 O Labirinto da Floresta 🌲</h2>
+
+    <p>
+        Encontre o gatinho escondido no coração da floresta! ❤️
+    </p>
+
+    <div id="labirinto">
+
+        <div class="florestaDecoracao decoracao1">🌲</div>
+        <div class="florestaDecoracao decoracao2">🌳</div>
+        <div class="florestaDecoracao decoracao3">🌲</div>
+        <div class="florestaDecoracao decoracao4">🌳</div>
+
+        <div id="paredesLabirinto"></div>
+
+        <img
+            id="gatoLabirinto"
+            src="gatinho cinza transparente.png"
+            alt="Gatinho cinza"
+        >
+
+        <div id="jogadorLabirinto">
+            🐱
+        </div>
+
+        <div id="efeitoRastro"></div>
+
+    </div>
+
+    <p id="mensagemLabirinto"></p>
+
+    <p class="dicaLabirinto">
+        Deslize o dedo pela tela ou use as setas do teclado.
+    </p>
+
+</section>
+
+
+<!-- =====================================================
+     FASE DO MONSTRO
+===================================================== -->
+
+<section id="faseMonstro" class="container tela escondido">
+
+    <h2>⚔️ A Batalha da Floresta ⚔️</h2>
+
+    <p>
+        Derrote o monstro e proteja o gatinho! 🐱✨
+    </p>
+
+    <div id="arenaMonstro">
+
+        <!-- cenário -->
+        <div class="cenariomonstro.png"></div>
+
+        <!-- obstáculos -->
+        <div class="obstaculo obstaculo1"></div>
+        <div class="obstaculo obstaculo2"></div>
+        <div class="obstaculo obstaculo3"></div>
+
+        <!-- gato -->
+
+    <img
+    id="gatoAtirador"
+    src="gatoAtirador.png"
+    alt="Gatinho atirador" 
+ 
+        <!-- monstro -->
+      
+  <img
+    
+  <img
+    id="monstro"
+    src="monstro.png"
+    alt="Monstro"
+     >
+
+        <!-- projéteis -->
+        <div id="projeteis"></div>
+
+        <!-- ataques do monstro -->
+        <div id="ataquesMonstro"></div>
+
+        <!-- efeitos -->
+        <div id="efeitosArena"></div>
+
+        <!-- barra do gato -->
+        <div class="barraVida gatoVida">
+
+            <span>🐱 VIDA</span>
+
+            <div class="barra">
+                <div id="vidaGato"></div>
+            </div>
+
+        </div>
+
+        <!-- barra do monstro -->
+        <div class="barraVida monstroVida">
+
+            <span>👹 MONSTRO</span>
+
+            <div class="barra">
+                <div id="vidaMonstro"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="controlesMonstro">
+
+        <button onclick="moverGatoBatalha('esquerda')">
+            ⬅️
+        </button>
+
+        <button onclick="atirarLuz()">
+            ✨ ATIRAR
+        </button>
+
+        <button onclick="moverGatoBatalha('direita')">
+            ➡️
+        </button>
+
+        <button onclick="pularBatalha()">
+            ⬆️
+        </button>
+
+    </div>
+
+    <p id="mensagemMonstro"></p>
+
+    <p class="dicaTeclado">
+        ⬅️ ➡️ movimentar • ⬆️ pular • ESPAÇO atacar
+    </p>
+
+</section>
+
+
+<!-- =====================================================
+     MEMÓRIA
+===================================================== -->
+
+<section id="memoria" class="container tela escondido">
+
+    <h2>🃏 Jogo da Memória ❤️</h2>
+
+    <p>
+        Encontre todos os pares para liberar a surpresa final!
+    </p>
+
+    <div id="cartas"></div>
+
+    <p id="resultadoMemoria"></p>
+
+</section>
+
+
+<!-- =====================================================
+     FINAL
+===================================================== -->
+
+<section id="finalGatinhos" class="escondido">
+
+    <div class="finalCenario"></div>
+
+    <img
+        id="gatoFinal1"
+        src="gatoFinal1_transparente.png"
+        alt="Gatinho final"
+    >
+
+    <img
+        id="gatoFinal2"
+        src="gatoFinal2_transparente.png"
+        alt="Outro gatinho final"
+    >
+
+    <div id="surpresaFinal">
+
+        <h1>🐱 ❤️ 🐱</h1>
+
+        <h2>
+            Finalmente juntos! 🥹❤️
+        </h2>
+
+        <p>
+            Algumas histórias foram feitas para terminar juntas. 💕
+        </p>
+
+        <h1>
+            💖✨ Eu te amo, Emely! ✨💖
+        </h1>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     ÁUDIO
+===================================================== -->
+
+<audio
+    id="musicaJogo"
+    src="musica.mp3"
+    loop>
+</audio>
+
+
+<!-- sons opcionais -->
+<audio id="somTiro" src="tiro.mp3"></audio>
+<audio id="somAcerto" src="acerto.mp3"></audio>
+<audio id="somDano" src="dano.mp3"></audio>
+<audio id="somMonstro" src="monstro.mp3"></audio>
+<audio id="somVitoria" src="vitoria.mp3"></audio>
+
+
+<!-- =====================================================
+     SCRIPT
+===================================================== -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
